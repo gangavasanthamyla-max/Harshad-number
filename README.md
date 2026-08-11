@@ -1,0 +1,2 @@
+# Harshad-number
+Harshad number
